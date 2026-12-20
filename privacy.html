@@ -11,7 +11,7 @@
 <header>
   <img src="icon.png" alt="BioPlus">
   <h1>BioPlus · بایۆپڵەس</h1>
-  <p>Privacy Policy · Effective 18 December 2026</p>
+  <p>Privacy Policy · Effective 19 December 2026</p>
 </header>
 <nav><a href="index.html">Support · پشتگیری</a><a href="privacy.html">Privacy Policy · سیاسەتی تایبەتمەندی</a></nav>
 <main>
@@ -24,10 +24,11 @@
   <ul>
     <li><b>Account information:</b> full name, nickname, email address, phone number, city, school name, biology teacher's name, gender, and a profile photo if you add one. Your password is handled by Firebase Authentication; we never see it.</li>
     <li><b>Learning data:</b> quiz results, points, mastered questions, wrong answers, daily streak, and last sign-in date.</li>
-    <li><b>Device information:</b> device model and an app-specific device identifier, used so each account is used on one device.</li>
+    <li><b>Device information:</b> device model, app version and an app-specific device identifier, used so each account is used on one device.</li>
     <li><b>Purchases and activation:</b> the Apple transaction ID and subscription expiry date, or the activation key you used. Payment is handled entirely by Apple; we never see your card details.</li>
     <li><b>Feedback:</b> messages and ratings you send from "Feedback", together with your name, phone number and city.</li>
     <li><b>Notifications:</b> a push notification token (Firebase Cloud Messaging) to deliver announcements from the teacher.</li>
+    <li><b>Crash reports:</b> when something in the app fails, a technical report with the error, the app version, the device model and the system version. It does not contain your name, email address, phone number or account ID, and it is deleted after about 90 days.</li>
   </ul>
 
   <h3>How we use it</h3>
@@ -37,6 +38,7 @@
     <li>To verify purchases and activation keys and prevent account sharing.</li>
     <li>To send lesson and exam announcements.</li>
     <li>To answer your questions and support requests.</li>
+    <li>To find and fix faults in the app.</li>
   </ul>
   <p>We do not show ads, we do not sell your data, and we do not use it to track you across other apps or websites.</p>
 
@@ -46,7 +48,7 @@
 
   <h3>Service providers</h3>
   <ul>
-    <li><b>Google Firebase:</b> accounts, database, notifications and Cloud Functions.</li>
+    <li><b>Google Firebase:</b> accounts, database, notifications, Cloud Functions and crash reports (Crashlytics).</li>
     <li><b>Cloudflare R2:</b> storage for textbook and notes files; no personal data is stored there.</li>
     <li><b>EmailJS:</b> sends the verification code to your email address when you sign up.</li>
     <li><b>YouTube:</b> lesson videos are played from YouTube, and Google's privacy policy applies to them.</li>
@@ -78,10 +80,11 @@
   <ul>
     <li><b>زانیاریی هەژمار:</b> ناوی سیانی، نازناو، ئیمەیڵ، ژمارەی مۆبایل، شار، ناوی قوتابخانە، ناوی مامۆستای زیندەزانی، ڕەگەز، و وێنەی پرۆفایل (ئەگەر خۆت دایبنێیت). وشەی نهێنی لە لایەن Firebase Authentication پارێزراوە و ئێمە نایبینین.</li>
     <li><b>زانیاریی خوێندن:</b> ئەنجامی تاقیکردنەوەکان، خاڵ، پرسیارە شارەزابووەکان، پرسیارە هەڵەکان، ستریکی ڕۆژانە، و کاتی دوایین چوونەژوورەوە.</li>
-    <li><b>زانیاریی ئامێر:</b> جۆری مۆبایلەکە و ناسنامەیەکی تایبەت بە ئەپەکە بۆ ئامێرەکە، بۆ ئەوەی هەر هەژمارێک تەنها لەسەر یەک ئامێر بەکاربهێنرێت.</li>
+    <li><b>زانیاریی ئامێر:</b> جۆری مۆبایلەکە، وەشانی ئەپەکە و ناسنامەیەکی تایبەت بە ئەپەکە بۆ ئامێرەکە، بۆ ئەوەی هەر هەژمارێک تەنها لەسەر یەک ئامێر بەکاربهێنرێت.</li>
     <li><b>کڕین و چالاککردن:</b> ژمارەی مامەڵەی Apple و بەرواری کۆتاییهاتنی بەشداری، یان ئەو کلیلەی بۆ چالاککردن بەکارت هێناوە. پارەدان بە تەواوی لە لایەن Apple ـەوە دەکرێت و ئێمە هیچ زانیارییەکی کارتی بانکیت نابینین.</li>
     <li><b>ڕاوبۆچوون:</b> ئەو نامە و هەڵسەنگاندنەی لە بەشی «ڕاو سەرنج و فیدباک» دەینێریت، لەگەڵ ناو، ژمارەی مۆبایل و شارەکەت.</li>
     <li><b>ئاگادارییەکان:</b> ناسنامەی ئاگادارکردنەوەی ئامێر (Firebase Cloud Messaging) بۆ ناردنی ئاگادارییەکانی مامۆستا.</li>
+    <li><b>ڕاپۆرتی هەڵەکان:</b> کاتێک شتێک لە ئەپەکەدا تێکدەچێت، ڕاپۆرتێکی تەکنیکی دەنێردرێت کە هەڵەکە، وەشانی ئەپ، جۆری مۆبایل و وەشانی سیستەمەکەی تێدایە. ناو، ئیمەیڵ، ژمارەی مۆبایل و ناسنامەی هەژمارەکەتی تێدا نییە، و دوای نزیکەی 90 ڕۆژ دەسڕێتەوە.</li>
   </ul>
 
   <h3>بۆچی بەکاریان دەهێنین</h3>
@@ -91,6 +94,7 @@
     <li>پشتڕاستکردنەوەی کڕین و کلیلی چالاککردن، و ڕێگرتن لە بەکارهێنانی هاوبەشی هەژمار.</li>
     <li>ناردنی ئاگادارییەکانی وانە و تاقیکردنەوە.</li>
     <li>وەڵامدانەوەی پرسیار و کێشەکانت.</li>
+    <li>دۆزینەوە و چاککردنی کێشەکانی ئەپەکە.</li>
   </ul>
   <p>ئێمە ڕیکلام پیشان نادەین، زانیارییەکانت نافرۆشین، و بۆ بەدواداچوون (tracking) بەکاریان ناهێنین.</p>
 
@@ -100,7 +104,7 @@
 
   <h3>خزمەتگوزارییەکانی لایەنی سێیەم</h3>
   <ul>
-    <li><b>Google Firebase:</b> بۆ هەژمار، بنکەی زانیاری، ئاگادارکردنەوە و Cloud Functions.</li>
+    <li><b>Google Firebase:</b> بۆ هەژمار، بنکەی زانیاری، ئاگادارکردنەوە، Cloud Functions و ڕاپۆرتی هەڵەکان (Crashlytics).</li>
     <li><b>Cloudflare R2:</b> بۆ هەڵگرتنی فایلی پەڕتووک و مەلزەمەکان. هیچ زانیارییەکی کەسی تێدا هەڵناگیرێت.</li>
     <li><b>EmailJS:</b> بۆ ناردنی کۆدی پشتڕاستکردنەوە بۆ ئیمەیڵەکەت لە کاتی تۆمارکردن.</li>
     <li><b>YouTube:</b> ڤیدیۆی وانەکان لە YouTube ـەوە پیشان دەدرێن، و سیاسەتی تایبەتمەندیی Google لەسەریان جێبەجێ دەبێت.</li>
